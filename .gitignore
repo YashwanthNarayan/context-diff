@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.env
+private/
+local/
+*.pack.txt
+*.zip

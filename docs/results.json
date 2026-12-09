@@ -1,0 +1,240 @@
+{
+  "seed": 20261209,
+  "variants_per_intervention": 16,
+  "interventions": 21,
+  "total": 336,
+  "material": 240,
+  "nonmaterial": 96,
+  "results": {
+    "naive_exact_text": {
+      "false_alerts": 80,
+      "missed_changes": 0,
+      "true_changes": 240,
+      "true_equivalents": 16
+    },
+    "context_diff_default": {
+      "false_alerts": 0,
+      "missed_changes": 0,
+      "true_changes": 240,
+      "true_equivalents": 96
+    },
+    "context_diff_strict_excerpt_order": {
+      "false_alerts": 16,
+      "missed_changes": 0,
+      "true_changes": 240,
+      "true_equivalents": 80
+    }
+  },
+  "per_intervention": [
+    {
+      "intervention": "identical",
+      "family": "control",
+      "oracle_change": false,
+      "predicted_change_counts": {
+        "naive_exact_text": 0,
+        "context_diff_default": 0,
+        "context_diff_strict_excerpt_order": 0
+      }
+    },
+    {
+      "intervention": "pretty JSON",
+      "family": "serialization",
+      "oracle_change": false,
+      "predicted_change_counts": {
+        "naive_exact_text": 16,
+        "context_diff_default": 0,
+        "context_diff_strict_excerpt_order": 0
+      }
+    },
+    {
+      "intervention": "recursive object key ordering",
+      "family": "serialization",
+      "oracle_change": false,
+      "predicted_change_counts": {
+        "naive_exact_text": 16,
+        "context_diff_default": 0,
+        "context_diff_strict_excerpt_order": 0
+      }
+    },
+    {
+      "intervention": "non-ASCII escape style",
+      "family": "serialization",
+      "oracle_change": false,
+      "predicted_change_counts": {
+        "naive_exact_text": 16,
+        "context_diff_default": 0,
+        "context_diff_strict_excerpt_order": 0
+      }
+    },
+    {
+      "intervention": "set-like missing slot order",
+      "family": "ordering",
+      "oracle_change": false,
+      "predicted_change_counts": {
+        "naive_exact_text": 16,
+        "context_diff_default": 0,
+        "context_diff_strict_excerpt_order": 0
+      }
+    },
+    {
+      "intervention": "shared excerpt sequence",
+      "family": "ordering",
+      "oracle_change": false,
+      "predicted_change_counts": {
+        "naive_exact_text": 16,
+        "context_diff_default": 0,
+        "context_diff_strict_excerpt_order": 16
+      }
+    },
+    {
+      "intervention": "fact value",
+      "family": "approved evidence",
+      "oracle_change": true,
+      "predicted_change_counts": {
+        "naive_exact_text": 16,
+        "context_diff_default": 16,
+        "context_diff_strict_excerpt_order": 16
+      }
+    },
+    {
+      "intervention": "provenance only",
+      "family": "approved evidence",
+      "oracle_change": true,
+      "predicted_change_counts": {
+        "naive_exact_text": 16,
+        "context_diff_default": 16,
+        "context_diff_strict_excerpt_order": 16
+      }
+    },
+    {
+      "intervention": "effective date only",
+      "family": "approved evidence",
+      "oracle_change": true,
+      "predicted_change_counts": {
+        "naive_exact_text": 16,
+        "context_diff_default": 16,
+        "context_diff_strict_excerpt_order": 16
+      }
+    },
+    {
+      "intervention": "fact removal",
+      "family": "approved evidence",
+      "oracle_change": true,
+      "predicted_change_counts": {
+        "naive_exact_text": 16,
+        "context_diff_default": 16,
+        "context_diff_strict_excerpt_order": 16
+      }
+    },
+    {
+      "intervention": "fact addition",
+      "family": "approved evidence",
+      "oracle_change": true,
+      "predicted_change_counts": {
+        "naive_exact_text": 16,
+        "context_diff_default": 16,
+        "context_diff_strict_excerpt_order": 16
+      }
+    },
+    {
+      "intervention": "excerpt edit",
+      "family": "unverified evidence",
+      "oracle_change": true,
+      "predicted_change_counts": {
+        "naive_exact_text": 16,
+        "context_diff_default": 16,
+        "context_diff_strict_excerpt_order": 16
+      }
+    },
+    {
+      "intervention": "excerpt addition",
+      "family": "unverified evidence",
+      "oracle_change": true,
+      "predicted_change_counts": {
+        "naive_exact_text": 16,
+        "context_diff_default": 16,
+        "context_diff_strict_excerpt_order": 16
+      }
+    },
+    {
+      "intervention": "excerpt removal",
+      "family": "unverified evidence",
+      "oracle_change": true,
+      "predicted_change_counts": {
+        "naive_exact_text": 16,
+        "context_diff_default": 16,
+        "context_diff_strict_excerpt_order": 16
+      }
+    },
+    {
+      "intervention": "scope selection",
+      "family": "context metadata",
+      "oracle_change": true,
+      "predicted_change_counts": {
+        "naive_exact_text": 16,
+        "context_diff_default": 16,
+        "context_diff_strict_excerpt_order": 16
+      }
+    },
+    {
+      "intervention": "missing slot",
+      "family": "context metadata",
+      "oracle_change": true,
+      "predicted_change_counts": {
+        "naive_exact_text": 16,
+        "context_diff_default": 16,
+        "context_diff_strict_excerpt_order": 16
+      }
+    },
+    {
+      "intervention": "conflicting slot",
+      "family": "context metadata",
+      "oracle_change": true,
+      "predicted_change_counts": {
+        "naive_exact_text": 16,
+        "context_diff_default": 16,
+        "context_diff_strict_excerpt_order": 16
+      }
+    },
+    {
+      "intervention": "budget omission",
+      "family": "context metadata",
+      "oracle_change": true,
+      "predicted_change_counts": {
+        "naive_exact_text": 16,
+        "context_diff_default": 16,
+        "context_diff_strict_excerpt_order": 16
+      }
+    },
+    {
+      "intervention": "question text only",
+      "family": "question and preamble",
+      "oracle_change": true,
+      "predicted_change_counts": {
+        "naive_exact_text": 16,
+        "context_diff_default": 16,
+        "context_diff_strict_excerpt_order": 16
+      }
+    },
+    {
+      "intervention": "question newline only",
+      "family": "question and preamble",
+      "oracle_change": true,
+      "predicted_change_counts": {
+        "naive_exact_text": 16,
+        "context_diff_default": 16,
+        "context_diff_strict_excerpt_order": 16
+      }
+    },
+    {
+      "intervention": "preamble mutation",
+      "family": "question and preamble",
+      "oracle_change": true,
+      "predicted_change_counts": {
+        "naive_exact_text": 16,
+        "context_diff_default": 16,
+        "context_diff_strict_excerpt_order": 16
+      }
+    }
+  ]
+}
